@@ -4,7 +4,8 @@
 down in March 2022, so the player's built-in updater has nothing to connect to.
 This script rebuilds the list from the live
 [Radio-Browser](https://www.radio-browser.info) directory: about 50,000 working
-stations in two minutes.
+stations in two minutes. Run it once by hand, or
+[set it to update itself every week](#run-it-weekly).
 
 ![The updater running](screenshot-updater.png)
 
@@ -60,6 +61,8 @@ keeps the last 12. Recommended: the station list rebuilds in two minutes, but
 your favourites can't be rebuilt.
 
 ## Run it weekly
+
+This is off until you set it up: paste the block below into PowerShell once.
 
 In `-Scheduled` mode it shows no prompts and writes to `update-log.txt`. It
 skips the run if the list is under six days old, and waits if RadioSure is
