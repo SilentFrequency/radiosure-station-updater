@@ -11,15 +11,15 @@ stations in two minutes. Run it once by hand, or
 
 ## 1. Get RadioSure
 
-The player is not included here. The last free build, **2.2.1046**, is kept at
+This updater is free, and the player is not included. The last free build, **2.2.1046**, is kept at
 **[JazzfanRS/Radiosure-station-database](https://github.com/JazzfanRS/Radiosure-station-database)**
 (`RS-2.2.1046-setup.exe`). [radiosure.fr](https://www.radiosure.fr) is the
 community hub, and has a database rebuilt daily if you would rather not run a
 script.
 
-- **Do not pay anyone for RadioSure.** Copies are sold, often bundled in skin
-  packs. Nobody has the right to resell it, and a repackaged installer from a
-  stranger is risky. Use the link above.
+- **Do not pay anyone for RadioSure.** Copies are sold, usually inside a paid
+  skin pack with the player included. Nobody has the right to resell the player,
+  and a repackaged installer from a stranger is risky. Use the link above.
 - **If you own the paid version, keep it.** Paid and free builds are numbered
   separately, so the free 2.2.1046 is *not* an upgrade over a paid 2.2.1042.
   The updater works with both.
